@@ -1,0 +1,6 @@
+streamlit
+mesa==2.2.1
+pydeck
+pandas
+numpy
+matplotlib
