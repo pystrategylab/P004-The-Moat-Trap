@@ -293,8 +293,16 @@ def render_real_map():
 
     view_state = pdk.ViewState(latitude=49.0, longitude=5.5, zoom=6, pitch=50, bearing=10)
 
-    deck = pdk.Deck(map_style=None, initial_view_state=view_state, layers=[layer_ardennes, layer_forts, layer_attack], tooltip={"text": "{name}"})
+    deck = pdk.Deck(
+        # 🟢 修复点：改用内置的 CARTO_ROAD 样式（无需 Token，稳定显示）
+        map_style=pdk.map_styles.CARTO_ROAD, 
+        
+        initial_view_state=view_state,
+        layers=[layer_ardennes, layer_forts, layer_attack],
+        tooltip={"text": "{name}"}
+    )
     return deck
+
 
 # ==========================================
 # 4. Streamlit 主程序 UI
