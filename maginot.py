@@ -311,7 +311,7 @@ def render_real_map():
 st.set_page_config(layout="wide", page_title="P004: 马奇诺防线陷阱")
 
 try:
-    st.sidebar.image("https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop,q=95/1evUiS818YahKfZE/pythonlogo2-AfiMET3ydIQjjfId.png", width=100)
+    st.sidebar.image("https://assets.zyrosite.com/1evUiS818YahKfZE/e-c-ay-e-oe2co-a-ae-aae23e-e--q71XI6476nMaTYUI.jpg", width=100)
 except:
     st.sidebar.markdown("**[Python Strategic Lab]**")
 
